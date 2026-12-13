@@ -95,7 +95,7 @@ In addition, 100% of the affected task escrow is refunded to the caller.
 ## Installation
 
 ```bash
-pip install agent-restaking-avs
+pip install "git+https://github.com/devsoniclk/agent-restaking-avs.git"
 ```
 
 Or install from source with development dependencies:
